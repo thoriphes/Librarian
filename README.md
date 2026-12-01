@@ -19,8 +19,10 @@ ones you still need, where they are, and what you get.
 - **Rewards page**: every reward choice for both quests. Choices that do not suit your class
   or talent spec are dimmed. Pick the one you want, and see where your librarian stands
   ("Show on Map").
-- **World map pins** for the books you are missing, on zone and continent maps (optionally the
-  ones in your bags too). Click = waypoint, Shift-click = the book's page.
+- **World map pins** for the books you are missing, on zone, continent and world maps (optionally
+  the ones in your bags too). Click = waypoint, Shift-click = the book's page. The pins go through
+  HereBeDragons, so map addons that redraw the world map (OpenMap's stitched map) show them too:
+  the neighbouring zones' books, at every zoom and in combat.
 - **Zone toast** when you enter a zone with a missing book (once per zone per session).
 - **Objective tracker section** listing the current zone's missing books and the books waiting
   to be turned in. Off by default: Blizzard's tracker does not really allow addon sections, so it
@@ -50,4 +52,5 @@ coordinates.
 
 ## License
 
-MIT, see [LICENSE](LICENSE).
+MIT, see [LICENSE](LICENSE). Bundled libraries keep their own licenses (HereBeDragons by
+Nevcairiel: BSD).

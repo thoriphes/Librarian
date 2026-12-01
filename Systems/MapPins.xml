@@ -1,6 +1,6 @@
 <Ui xmlns="http://www.blizzard.com/wow/ui/">
-    <!-- World map pin. The map's pin pool needs the pin methods before AcquirePin calls them,
-         so OnLoad (run at creation) mixes in Librarian.PinMixin - no global mixin name. -->
+    <!-- World map pin, handed to HereBeDragons-Pins (Systems/MapPins.lua). OnLoad (run at
+         creation) mixes in Librarian.PinMixin - no global mixin name. -->
     <Button name="LibrarianBookPinTemplate" virtual="true">
         <Size x="22" y="22"/>
         <Layers>
@@ -27,7 +27,7 @@
             </Layer>
         </Layers>
         <Scripts>
-            <OnLoad>Mixin(self, Librarian.PinMixin)</OnLoad>
+            <OnLoad>Mixin(self, Librarian.PinMixin) self:OnLoad()</OnLoad>
         </Scripts>
     </Button>
 </Ui>
